@@ -1,0 +1,2 @@
+# Cringebot
+bot discord
